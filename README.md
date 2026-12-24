@@ -11,7 +11,7 @@ I study Arts and Sciences at University College London on the Sciences and Engin
 - **[Callable bond valuation](https://github.com/Yukiii0517/callable-bond-lattice)** · C++ and Python  
   A short-rate tree prices three versions of a ten-year bond. Independent calculations check how the issuer’s redemption rights change its value.
 - **[Hedging a barrier option](https://github.com/Yukiii0517/fx-barrier-hedging)** · PyTorch and Monte Carlo simulation  
-  A learned trading band narrowly beat a fixed band at 10% simulated volatility. The ranking reversed at 15%.
+  A learned band narrowly beat a fixed trading rule at 10% simulated volatility. The results at 15% depended on the fitted policy.
 - **[Treasury spread risk limits](https://github.com/Yukiii0517/treasury-spread-limits)** · Time series and risk forecasting  
   Five forecasting methods set positions on 1,999 historical dates. The best quantile score and the fewest budget breaches came from different methods.
 
